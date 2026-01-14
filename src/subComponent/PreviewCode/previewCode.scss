@@ -1,0 +1,19 @@
+.copyBtn {
+  animation: rotate-center 1s ease-in-out both;
+  scale: 1.5;
+  svg{
+    stroke : green;
+  }
+  
+}
+
+@keyframes rotate-center {
+  0% {
+    -webkit-transform: rotate(0);
+    transform: rotate(0);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
